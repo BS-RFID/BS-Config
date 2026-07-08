@@ -1,2 +1,9 @@
-# -
-يتم تعديل مشاريعي من هنا
+{
+  "ESP": true,
+  "Vehicle": true,
+  "Grenade": true,
+  "Speed": false,
+  "Fly": false,
+  "MenuColor": "#FF0000",
+  "ESPColor": "#00FFFF"
+}
