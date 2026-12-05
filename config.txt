@@ -1,1 +1,1 @@
-ModName=BS RFID TEST
+ModName=BS BS
