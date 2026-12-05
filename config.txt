@@ -1,1 +1,1 @@
-ModName=BS BS
+ModName=BS 
